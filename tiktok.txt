@@ -6666,3 +6666,10 @@
 0.0.0.0	im-image.tiktokv.com
 0.0.0.0	p19-vod-sign-useast2a.tiktokcdn-eu.com
 0.0.0.0	sf16-teko2.tiktokcdn-eu.com
+0.0.0.0	v16-webapp.tiktokcdn-eu.com
+0.0.0.0	v16-webapp-prime.tiktok.com
+0.0.0.0	v31.tiktokcdn-eu.com
+0.0.0.0	v16-cla.tiktokcdn-eu.com
+0.0.0.0	p16-search-fe-static.tiktokcdn-us.com
+0.0.0.0	p16-common-sign.tiktokcdn-eu.com
+0.0.0.0	sf-gecko-proxy-source.tiktokcdn.com
